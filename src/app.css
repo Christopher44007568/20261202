@@ -1,0 +1,84 @@
+:root {
+  color-scheme: light;
+  --paper: #f3f0e7;
+  --paper-deep: #ebe7dc;
+  --paper-warm: #f9f7f0;
+  --ink: #202b26;
+  --ink-mid: #4d5a53;
+  --ink-soft: #7b817a;
+  --forest: #17362f;
+  --forest-light: #245346;
+  --sage: #89a294;
+  --line: #dedacf;
+  --line-soft: #eae6dc;
+  --accent: #c65a3b;
+  --accent-soft: #f8e8e1;
+  --gold: #b8892e;
+  --font-sans:
+    'Avenir Next', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB',
+    'Microsoft YaHei', 'Droid Sans Fallback', sans-serif;
+  --font-serif:
+    'Iowan Old Style', 'Palatino Linotype', 'Noto Serif CJK SC', 'Songti SC',
+    'Source Han Serif SC', 'Droid Sans Fallback', Georgia, serif;
+  --font-source:
+    'Noto Naskh Arabic', 'Traditional Arabic', 'Geeza Pro', 'Scheherazade New',
+    'DejaVu Serif', serif;
+  --font-mono:
+    'SFMono-Regular', 'Cascadia Code', 'Roboto Mono', 'Noto Mono', monospace;
+  font-family: var(--font-sans);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  background: var(--paper);
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  color: var(--ink);
+  background:
+    radial-gradient(circle at 12% 8%, rgba(255, 255, 255, 0.65), transparent 32%),
+    radial-gradient(circle at 88% 90%, rgba(220, 213, 197, 0.32), transparent 38%),
+    var(--paper);
+}
+
+button,
+input,
+textarea {
+  font-family: inherit;
+}
+
+button {
+  -webkit-tap-highlight-color: transparent;
+}
+
+::selection {
+  color: #fff;
+  background: rgba(35, 92, 75, 0.65);
+}
+
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-thumb {
+  border: 2px solid transparent;
+  border-radius: 99px;
+  background: #cec8ba;
+  background-clip: padding-box;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
