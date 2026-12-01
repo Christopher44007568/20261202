@@ -1,0 +1,10 @@
+{
+  "name": "emergency-dependency-graph",
+  "version": "1.0.0",
+  "private": true,
+  "description": "应急任务依赖图：Web Components + SVG，前端完成时间窗口与失败仿真计算",
+  "scripts": {
+    "test": "node --test test/engine.test.js",
+    "serve": "python3 -m http.server 8123"
+  }
+}

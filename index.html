@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>应急任务依赖图 · Web Components + SVG 失败仿真</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="22" height="22"><path d="M12 2 L21 20 H3 Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M12 9 v5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="17" r="1.3" fill="currentColor"/></svg>
+      </div>
+      <div class="brand-text">
+        <h1>应急任务依赖图 <span class="brand-sub">Emergency Dependency Graph</span></h1>
+        <p>化工储罐泄漏处置 · 开始窗口 / 最短耗时 / 责任角色 / 替代任务 · 硬依赖与软依赖 · 失败替代路径与独占资源互斥（时间窗口与仿真全部由前端计算）</p>
+      </div>
+    </div>
+    <div class="scenario-bar" id="scenarioBar" role="group" aria-label="失败模拟场景">
+      <button type="button" class="btn btn-danger" data-scenario="T04">① T04 侦检失败 · 双替代路径</button>
+      <button type="button" class="btn btn-warn" data-scenario="T05">② T05 疏散失败 · 窗口冲突</button>
+      <button type="button" class="btn btn-dead" data-scenario="T12">③ T12 转运失败 · 分支中断</button>
+      <button type="button" class="btn btn-ghost" id="resetBtn">重置基线</button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="graph-card" aria-label="依赖图区域">
+      <div class="card-head">
+        <h2>任务依赖网络
+          <span class="head-tag">Web Component · SVG · 前端调度</span>
+        </h2>
+        <div class="legend" id="legend">
+          <span class="legend-item"><svg width="34" height="10"><line x1="1" y1="5" x2="31" y2="5" stroke="#94a3b8" stroke-width="2.4"/></svg>硬依赖</span>
+          <span class="legend-item"><svg width="34" height="10"><line x1="1" y1="5" x2="31" y2="5" stroke="#2dd4bf" stroke-width="2.2" stroke-dasharray="7 5"/></svg>软依赖</span>
+          <span class="legend-item"><svg width="34" height="10"><line x1="1" y1="5" x2="31" y2="5" stroke="#8b5cf6" stroke-width="2.2" stroke-dasharray="2 6" stroke-linecap="round"/></svg>替代关系</span>
+          <span class="legend-item"><span class="swatch swatch-failed"></span>失败</span>
+          <span class="legend-item"><span class="swatch swatch-blocked"></span>阻断分支</span>
+          <span class="legend-item"><span class="swatch swatch-window"></span>窗口冲突</span>
+          <span class="legend-item"><span class="swatch swatch-mutex"></span>资源互斥</span>
+        </div>
+      </div>
+      <dependency-graph id="graph"></dependency-graph>
+      <div class="graph-status" id="graphStatus" aria-live="polite"></div>
+    </section>
+
+    <aside class="side">
+      <nav class="tabs" role="tablist">
+        <button type="button" class="tab active" data-tab="detail" role="tab">节点详情</button>
+        <button type="button" class="tab" data-tab="report" role="tab">模拟报告<span class="tab-badge" id="reportBadge" hidden>0</span></button>
+        <button type="button" class="tab" data-tab="table" role="tab">调度表</button>
+      </nav>
+      <div class="tab-panel" id="panel-detail" role="tabpanel"></div>
+      <div class="tab-panel hidden" id="panel-report" role="tabpanel"></div>
+      <div class="tab-panel hidden" id="panel-table" role="tabpanel"></div>
+    </aside>
+  </main>
+
+  <footer class="foot">
+    <span>数据为演示场景，时间以 T0 = 08:00 为基准（分钟）。</span>
+    <span>计算内核：<code>js/engine.js</code> · 组件：<code>js/dependency-graph.js</code> · 测试：<code>node --test test/engine.test.js</code></span>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/engine.js"></script>
+  <script src="js/dependency-graph.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
