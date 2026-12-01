@@ -1,0 +1,24 @@
+{
+  "name": "transport-capacity-view",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Lit + SVG 运输路径容量视图：场站节点、有向边容量/里程/限制条件、可达路径与容量瓶颈分析",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test --test-isolation=process"
+  },
+  "dependencies": {
+    "lit": "^3.2.1"
+  },
+  "devDependencies": {
+    "@lit-labs/ssr": "^3.3.1",
+    "jsdom": "^25.0.1",
+    "vite": "^7.0.0"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true
+  }
+}
