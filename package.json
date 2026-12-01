@@ -1,0 +1,12 @@
+{
+  "name": "fault-tree-editor",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "本地优先的故障树编辑器（Vue 3 + SVG，零构建、零网络依赖）",
+  "scripts": {
+    "test": "node --test tests/faultTree.test.js",
+    "test:browser": "node --test tests/browser.smoke.test.js",
+    "serve": "python3 -m http.server 8080"
+  }
+}
