@@ -1,0 +1,175 @@
+{
+  "asOf": "2026-12-02",
+  "departments": [
+    { "id": "exec", "name": "总经办", "code": "GMO" },
+    { "id": "tech", "name": "技术中心", "code": "TECH" },
+    { "id": "fin", "name": "财务中心", "code": "FIN" },
+    { "id": "mkt", "name": "市场中心", "code": "MKT" }
+  ],
+  "positions": [
+    {
+      "id": "ceo",
+      "name": "总经理",
+      "deptId": "exec",
+      "holder": "周岚",
+      "reportsTo": [],
+      "responsibilities": [
+        { "id": "r-ceo-1", "name": "战略决策", "vacant": false },
+        { "id": "r-ceo-2", "name": "最终审批", "vacant": false }
+      ]
+    },
+    {
+      "id": "cto",
+      "name": "技术总监",
+      "deptId": "tech",
+      "holder": "高航",
+      "reportsTo": ["ceo"],
+      "responsibilities": [
+        { "id": "r-cto-1", "name": "技术架构", "vacant": false },
+        { "id": "r-cto-2", "name": "研发预算", "vacant": false }
+      ]
+    },
+    {
+      "id": "cfo",
+      "name": "财务总监",
+      "deptId": "fin",
+      "holder": "沈知远",
+      "reportsTo": ["ceo"],
+      "responsibilities": [
+        { "id": "r-cfo-1", "name": "资金管理", "vacant": false },
+        { "id": "r-cfo-2", "name": "财务合规", "vacant": false }
+      ]
+    },
+    {
+      "id": "cmo",
+      "name": "市场总监",
+      "deptId": "mkt",
+      "holder": null,
+      "reportsTo": ["ceo"],
+      "responsibilities": [
+        { "id": "r-cmo-1", "name": "市场策略", "vacant": true },
+        { "id": "r-cmo-2", "name": "品牌预算", "vacant": true }
+      ]
+    },
+    {
+      "id": "lead",
+      "name": "研发组长",
+      "deptId": "tech",
+      "holder": "林夏",
+      "reportsTo": ["cto"],
+      "responsibilities": [
+        { "id": "r-lead-1", "name": "迭代排期", "vacant": false },
+        { "id": "r-lead-2", "name": "代码评审", "vacant": false }
+      ]
+    },
+    {
+      "id": "dev",
+      "name": "后端工程师",
+      "deptId": "tech",
+      "holder": "陆野",
+      "reportsTo": ["lead"],
+      "responsibilities": [
+        { "id": "r-dev-1", "name": "服务开发", "vacant": false }
+      ]
+    },
+    {
+      "id": "sec",
+      "name": "安全工程师",
+      "deptId": "tech",
+      "holder": "白澈",
+      "reportsTo": ["cto", "cfo"],
+      "responsibilities": [
+        { "id": "r-sec-1", "name": "安全审计", "vacant": false },
+        { "id": "r-sec-2", "name": "权限管控", "vacant": true }
+      ]
+    },
+    {
+      "id": "acct",
+      "name": "会计",
+      "deptId": "fin",
+      "holder": "苏晴",
+      "reportsTo": ["cfo"],
+      "responsibilities": [
+        { "id": "r-acct-1", "name": "账务核算", "vacant": false },
+        { "id": "r-acct-2", "name": "税务申报", "vacant": true }
+      ]
+    },
+    {
+      "id": "cashier",
+      "name": "出纳",
+      "deptId": "fin",
+      "holder": "何苗",
+      "reportsTo": ["cfo"],
+      "responsibilities": [
+        { "id": "r-cash-1", "name": "资金收付", "vacant": false }
+      ]
+    },
+    {
+      "id": "mkt-sp",
+      "name": "市场专员",
+      "deptId": "mkt",
+      "holder": "唐棠",
+      "reportsTo": ["cmo"],
+      "responsibilities": [
+        { "id": "r-msp-1", "name": "活动执行", "vacant": false },
+        { "id": "r-msp-2", "name": "渠道运营", "vacant": true }
+      ]
+    }
+  ],
+  "delegations": [
+    {
+      "id": "d1",
+      "fromPositionId": "cto",
+      "toPositionId": "lead",
+      "responsibilityId": "r-cto-2",
+      "startDate": "2026-11-01",
+      "endDate": "2026-12-31",
+      "note": "技术总监出差，研发预算审批代理"
+    },
+    {
+      "id": "d2",
+      "fromPositionId": "cmo",
+      "toPositionId": "ceo",
+      "responsibilityId": "r-cmo-1",
+      "startDate": "2026-10-15",
+      "endDate": "2027-03-31",
+      "note": "市场总监空缺期间，市场策略由总经理临时代理"
+    },
+    {
+      "id": "d3",
+      "fromPositionId": "acct",
+      "toPositionId": "cashier",
+      "responsibilityId": "r-acct-2",
+      "startDate": "2026-09-01",
+      "endDate": "2026-11-15",
+      "note": "已过期：税务申报代理，到期自动失效"
+    },
+    {
+      "id": "d4",
+      "fromPositionId": "sec",
+      "toPositionId": "lead",
+      "responsibilityId": "r-sec-1",
+      "startDate": "2026-12-01",
+      "endDate": "2026-12-20",
+      "note": "安全审计临时授权（代理链节点 A）"
+    },
+    {
+      "id": "d5",
+      "fromPositionId": "lead",
+      "toPositionId": "sec",
+      "responsibilityId": "r-lead-1",
+      "startDate": "2026-11-25",
+      "endDate": "2026-12-18",
+      "note": "迭代排期交叉授权（代理链节点 B，与 d4 构成循环）"
+    },
+    {
+      "id": "d6",
+      "fromPositionId": "dev",
+      "toPositionId": "lead",
+      "responsibilityId": "r-dev-1",
+      "startDate": "2027-01-01",
+      "endDate": "2027-02-01",
+      "note": "未生效：明年初休假的预置代理"
+    }
+  ]
+}
