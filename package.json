@@ -1,0 +1,26 @@
+{
+  "name": "assembly-sequence-editor",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "装配顺序图编辑器：Lit + SVG 画布，支持子装配、工具冲突检查与顺序预览",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "lit": "^3.2.1"
+  },
+  "devDependencies": {
+    "happy-dom": "^21.0.4",
+    "typescript": "~5.6.3",
+    "vite": "^6.0.3",
+    "vitest": "^3.0.0"
+  },
+  "allowScripts": {
+    "esbuild@0.25.12": true
+  }
+}
