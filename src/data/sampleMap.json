@@ -1,0 +1,34 @@
+{
+  "name": "市博物馆一层动线样例",
+  "halls": [
+    { "id": "H1", "name": "序厅", "x": 90, "y": 300, "w": 130, "h": 110, "isEntry": true },
+    { "id": "H2", "name": "通史厅", "x": 320, "y": 120, "w": 150, "h": 120 },
+    { "id": "H3", "name": "书画厅", "x": 580, "y": 90, "w": 150, "h": 120 },
+    { "id": "H4", "name": "陶瓷厅", "x": 580, "y": 330, "w": 150, "h": 120 },
+    { "id": "H5", "name": "数字厅", "x": 320, "y": 420, "w": 150, "h": 120 },
+    { "id": "H6", "name": "临展厅", "x": 830, "y": 210, "w": 140, "h": 120 },
+    { "id": "H7", "name": "出口厅", "x": 1060, "y": 300, "w": 130, "h": 110, "isExit": true }
+  ],
+  "exhibits": [
+    { "id": "E1", "hallId": "H1", "name": "导览总览", "dx": 0.5, "dy": 0.55 },
+    { "id": "E2", "hallId": "H2", "name": "青铜重器", "dx": 0.3, "dy": 0.4 },
+    { "id": "E3", "hallId": "H2", "name": "古城沙盘", "dx": 0.7, "dy": 0.6 },
+    { "id": "E4", "hallId": "H3", "name": "山水长卷", "dx": 0.5, "dy": 0.5 },
+    { "id": "E5", "hallId": "H4", "name": "青花瓷器", "dx": 0.35, "dy": 0.45 },
+    { "id": "E6", "hallId": "H4", "name": "釉彩展柜", "dx": 0.7, "dy": 0.6 },
+    { "id": "E7", "hallId": "H5", "name": "沉浸影院", "dx": 0.5, "dy": 0.5 },
+    { "id": "E8", "hallId": "H6", "name": "特展主墙", "dx": 0.5, "dy": 0.5 }
+  ],
+  "routes": [
+    { "id": "R1", "from": "H1", "to": "H2", "bidirectional": true, "durationMin": 3, "capacity": 120 },
+    { "id": "R2", "from": "H1", "to": "H5", "bidirectional": true, "durationMin": 4, "capacity": 90 },
+    { "id": "R3", "from": "H2", "to": "H3", "bidirectional": false, "durationMin": 2, "capacity": 60 },
+    { "id": "R4", "from": "H3", "to": "H4", "bidirectional": false, "durationMin": 2, "capacity": 45 },
+    { "id": "R5", "from": "H4", "to": "H2", "bidirectional": false, "durationMin": 3, "capacity": 45 },
+    { "id": "R6", "from": "H5", "to": "H4", "bidirectional": true, "durationMin": 3, "capacity": 80 },
+    { "id": "R7", "from": "H3", "to": "H6", "bidirectional": true, "durationMin": 4, "capacity": 70 },
+    { "id": "R8", "from": "H4", "to": "H6", "bidirectional": true, "durationMin": 3, "capacity": 35 },
+    { "id": "R9", "from": "H6", "to": "H7", "bidirectional": false, "durationMin": 2, "capacity": 100 },
+    { "id": "R10", "from": "H5", "to": "H7", "bidirectional": true, "durationMin": 8, "capacity": 50 }
+  ]
+}
