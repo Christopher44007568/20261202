@@ -1,0 +1,128 @@
+:root {
+  --bg: #f4f6fb;
+  --panel: #ffffff;
+  --border: #dde3ee;
+  --text: #1f2733;
+  --muted: #6b7688;
+  --primary: #3556e0;
+  --primary-soft: #e8edff;
+  --danger: #d83a52;
+  --danger-soft: #fde8eb;
+  --warning: #b7791f;
+  --warning-soft: #fdf3e0;
+  --success: #1f9d63;
+  --success-soft: #e3f7ee;
+  --shadow: 0 10px 30px rgba(23, 33, 60, 0.08);
+  --radius: 12px;
+  font-family: 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', system-ui, sans-serif;
+  color: var(--text);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  min-height: 100vh;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+  border: 1px solid var(--border);
+  background: var(--panel);
+  color: var(--text);
+  border-radius: 8px;
+  padding: 6px 12px;
+  transition: all 0.15s ease;
+}
+
+button:hover:not(:disabled) {
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+button.primary {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: #fff;
+}
+
+button.primary:hover:not(:disabled) {
+  color: #fff;
+  filter: brightness(1.08);
+}
+
+button.danger {
+  color: var(--danger);
+  border-color: var(--danger);
+  background: var(--panel);
+}
+
+button.danger:hover:not(:disabled) {
+  background: var(--danger);
+  color: #fff;
+}
+
+input,
+select,
+textarea {
+  font: inherit;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 6px 10px;
+  color: var(--text);
+  background: #fff;
+  width: 100%;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 2px solid var(--primary-soft);
+  border-color: var(--primary);
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 12px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--primary-soft);
+  color: var(--primary);
+  white-space: nowrap;
+}
+
+.badge.repeat {
+  background: var(--warning-soft);
+  color: var(--warning);
+}
+
+.flash {
+  animation: flash 2.4s ease;
+}
+
+@keyframes flash {
+  0%,
+  40% {
+    box-shadow: 0 0 0 3px var(--primary);
+  }
+  100% {
+    box-shadow: none;
+  }
+}
+
+.drag-over {
+  outline: 2px dashed var(--primary);
+  outline-offset: 4px;
+  background: var(--primary-soft);
+}
