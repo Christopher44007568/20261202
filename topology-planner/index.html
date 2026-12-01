@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>本地网络拓扑规划器</title>
+  <link rel="stylesheet" href="./assets/styles.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div>
+      <h1>本地网络拓扑规划器</h1>
+      <p>路由器 / 交换机 / 主机 / 安全分区，支持端口方向、带宽与分区策略诊断</p>
+    </div>
+    <topology-toolbar></topology-toolbar>
+  </header>
+
+  <main class="layout">
+    <section class="canvas-pane">
+      <topology-canvas></topology-canvas>
+      <p class="hint">
+        拖拽节点可移动位置；把节点拖入其他安全分区并松开，将自动重算全部诊断。
+        红色描边表示错误，琥珀色表示警告，红色虚线表示跨分区非法连接。
+      </p>
+    </section>
+
+    <aside class="side-pane">
+      <inspector-panel></inspector-panel>
+      <hr />
+      <diagnostic-list></diagnostic-list>
+    </aside>
+  </main>
+
+  <script type="module" src="./src/app.js"></script>
+</body>
+</html>

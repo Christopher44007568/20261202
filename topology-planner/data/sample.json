@@ -1,0 +1,169 @@
+{
+  "version": 1,
+  "title": "本地网络拓扑样例",
+  "zones": [
+    { "id": "untrust", "name": "互联网区", "bounds": { "x": 20, "y": 80, "width": 280, "height": 520 } },
+    { "id": "dmz", "name": "DMZ 隔离区", "bounds": { "x": 340, "y": 80, "width": 300, "height": 520 } },
+    { "id": "trust", "name": "可信内网区", "bounds": { "x": 680, "y": 80, "width": 300, "height": 520 } }
+  ],
+  "zonePolicies": [
+    { "from": "untrust", "to": "dmz", "allowedModes": ["full", "half"] },
+    { "from": "dmz", "to": "untrust", "allowedModes": ["full", "half"] },
+    { "from": "dmz", "to": "trust", "allowedModes": ["full", "half"] },
+    { "from": "trust", "to": "dmz", "allowedModes": ["full", "half"] }
+  ],
+  "nodes": [
+    {
+      "id": "r-edge", "type": "router", "name": "边界路由器", "zone": "untrust",
+      "position": { "x": 130, "y": 140 },
+      "ports": [
+        { "id": "eth0", "name": "eth0", "capacity": 1000, "role": "wan" },
+        { "id": "eth1", "name": "eth1", "capacity": 1000 },
+        { "id": "eth2", "name": "eth2", "capacity": 1000 }
+      ]
+    },
+    {
+      "id": "r-dmz", "type": "router", "name": "DMZ 路由器", "zone": "dmz",
+      "position": { "x": 470, "y": 140 },
+      "ports": [
+        { "id": "eth0", "name": "eth0", "capacity": 1000 },
+        { "id": "eth1", "name": "eth1", "capacity": 1000 },
+        { "id": "eth2", "name": "eth2", "capacity": 1000 }
+      ]
+    },
+    {
+      "id": "r-core", "type": "router", "name": "核心路由器", "zone": "trust",
+      "position": { "x": 810, "y": 140 },
+      "ports": [
+        { "id": "eth0", "name": "eth0", "capacity": 1000 },
+        { "id": "eth1", "name": "eth1", "capacity": 1000 },
+        { "id": "eth2", "name": "eth2", "capacity": 1000 }
+      ]
+    },
+    {
+      "id": "sw-dmz", "type": "switch", "name": "DMZ 交换机", "zone": "dmz",
+      "position": { "x": 470, "y": 300 },
+      "ports": [
+        { "id": "ge0", "name": "ge0", "capacity": 1000 },
+        { "id": "ge1", "name": "ge1", "capacity": 100 },
+        { "id": "ge2", "name": "ge2", "capacity": 100 }
+      ]
+    },
+    {
+      "id": "sw-trust", "type": "switch", "name": "内网交换机", "zone": "trust",
+      "position": { "x": 810, "y": 300 },
+      "ports": [
+        { "id": "ge0", "name": "ge0", "capacity": 1000 },
+        { "id": "ge1", "name": "ge1", "capacity": 1000 },
+        { "id": "ge2", "name": "ge2", "capacity": 100 }
+      ]
+    },
+    {
+      "id": "h-web", "type": "host", "name": "Web 服务器", "zone": "dmz",
+      "position": { "x": 400, "y": 460 },
+      "ports": [{ "id": "eth0", "name": "eth0", "capacity": 100 }]
+    },
+    {
+      "id": "h-cache", "type": "host", "name": "缓存服务器", "zone": "dmz",
+      "position": { "x": 540, "y": 460 },
+      "ports": [{ "id": "eth0", "name": "eth0", "capacity": 1000 }]
+    },
+    {
+      "id": "h-db", "type": "host", "name": "数据库服务器", "zone": "trust",
+      "position": { "x": 750, "y": 460 },
+      "ports": [{ "id": "eth0", "name": "eth0", "capacity": 100 }]
+    },
+    {
+      "id": "h-pc", "type": "host", "name": "办公主机", "zone": "trust",
+      "position": { "x": 880, "y": 460 },
+      "ports": [{ "id": "eth0", "name": "eth0", "capacity": 100 }]
+    },
+    {
+      "id": "h-iso", "type": "host", "name": "隔离主机 A", "zone": "trust",
+      "position": { "x": 750, "y": 580 },
+      "ports": [{ "id": "eth0", "name": "eth0", "capacity": 100 }]
+    },
+    {
+      "id": "h-iso2", "type": "host", "name": "隔离主机 B", "zone": "trust",
+      "position": { "x": 880, "y": 580 },
+      "ports": [{ "id": "eth0", "name": "eth0", "capacity": 100 }]
+    }
+  ],
+  "links": [
+    {
+      "id": "lk-1", "mode": "full", "bandwidth": 500,
+      "endpoints": [
+        { "node": "r-edge", "port": "eth1", "direction": "bidirectional" },
+        { "node": "r-dmz", "port": "eth0", "direction": "bidirectional" }
+      ]
+    },
+    {
+      "id": "lk-2", "mode": "full", "bandwidth": 1000,
+      "endpoints": [
+        { "node": "r-dmz", "port": "eth1", "direction": "bidirectional" },
+        { "node": "sw-dmz", "port": "ge0", "direction": "bidirectional" }
+      ]
+    },
+    {
+      "id": "lk-3", "mode": "half", "bandwidth": 80,
+      "endpoints": [
+        { "node": "sw-dmz", "port": "ge1", "direction": "egress" },
+        { "node": "h-web", "port": "eth0", "direction": "ingress" }
+      ]
+    },
+    {
+      "id": "lk-4", "mode": "half", "bandwidth": 130,
+      "endpoints": [
+        { "node": "sw-dmz", "port": "ge2", "direction": "egress" },
+        { "node": "h-cache", "port": "eth0", "direction": "ingress" }
+      ]
+    },
+    {
+      "id": "lk-5", "mode": "full", "bandwidth": 1000,
+      "endpoints": [
+        { "node": "r-dmz", "port": "eth2", "direction": "bidirectional" },
+        { "node": "r-core", "port": "eth0", "direction": "bidirectional" }
+      ]
+    },
+    {
+      "id": "lk-6", "mode": "full", "bandwidth": 1000,
+      "endpoints": [
+        { "node": "r-core", "port": "eth1", "direction": "bidirectional" },
+        { "node": "sw-trust", "port": "ge0", "direction": "bidirectional" }
+      ]
+    },
+    {
+      "id": "lk-7", "mode": "full", "bandwidth": 100,
+      "endpoints": [
+        { "node": "sw-trust", "port": "ge1", "direction": "bidirectional" },
+        { "node": "h-db", "port": "eth0", "direction": "bidirectional" }
+      ]
+    },
+    {
+      "id": "lk-8", "mode": "half", "bandwidth": 50,
+      "endpoints": [
+        { "node": "sw-trust", "port": "ge2", "direction": "egress" },
+        { "node": "h-pc", "port": "eth0", "direction": "ingress" }
+      ]
+    },
+    {
+      "id": "lk-9", "mode": "half", "bandwidth": 200,
+      "endpoints": [
+        { "node": "r-edge", "port": "eth2", "direction": "egress" },
+        { "node": "r-core", "port": "eth2", "direction": "ingress" }
+      ]
+    },
+    {
+      "id": "lk-10", "mode": "full", "bandwidth": 100,
+      "endpoints": [
+        { "node": "h-iso", "port": "eth0", "direction": "bidirectional" },
+        { "node": "h-iso2", "port": "eth0", "direction": "bidirectional" }
+      ]
+    }
+  ],
+  "expectedDiagnostics": [
+    { "rule": "illegal-zone", "severity": "error", "target": "lk-9" },
+    { "rule": "no-egress", "severity": "error", "target": "h-iso+h-iso2" },
+    { "rule": "port-overusage", "severity": "warning", "target": "sw-dmz/ge2" }
+  ]
+}

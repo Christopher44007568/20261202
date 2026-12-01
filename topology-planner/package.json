@@ -1,0 +1,15 @@
+{
+  "name": "local-network-topology-planner",
+  "version": "1.0.0",
+  "private": true,
+  "description": "本地网络拓扑规划器：Web Components + SVG，支持分区/端口诊断与导入导出往返校验",
+  "type": "module",
+  "scripts": {
+    "start": "python3 -m http.server 8080",
+    "test": "node --test",
+    "test:dom": "NODE_PATH=/tmp/ui-check/node_modules node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
