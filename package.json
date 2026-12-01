@@ -1,0 +1,23 @@
+{
+  "name": "lab-step-planner",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Lit + SVG 实验步骤依赖规划器",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit",
+    "preview": "vite preview",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "lit": "^3.3.0"
+  },
+  "devDependencies": {
+    "happy-dom": "^17.6.3",
+    "typescript": "~5.7.2",
+    "vite": "^6.3.5",
+    "vitest": "^3.1.4"
+  }
+}
