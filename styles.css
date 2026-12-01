@@ -1,0 +1,165 @@
+:root {
+  color-scheme: light;
+  font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+body {
+  margin: 0;
+  background: #f4f5f0;
+  color: #222;
+}
+main {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+header h1 {
+  margin-bottom: 0.25rem;
+}
+.subtitle {
+  color: #556;
+  margin: 0.25rem 0;
+}
+.queue-status {
+  font-size: 0.85rem;
+  color: #37507a;
+  background: #e8eefb;
+  display: inline-block;
+  padding: 0.25rem 0.6rem;
+  border-radius: 6px;
+}
+.layout {
+  display: grid;
+  grid-template-columns: 340px 1fr;
+  gap: 1rem;
+  align-items: start;
+}
+.panel {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 1rem;
+}
+.panel-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.point-list {
+  list-style: none;
+  padding: 0;
+  margin: 0.5rem 0 0;
+}
+.point-list li {
+  border-top: 1px solid #eee;
+  padding: 0.5rem 0.25rem;
+}
+.point-list li.selected {
+  background: #f0f6ff;
+}
+.point-link {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  background: none;
+  border: none;
+  text-align: left;
+  width: 100%;
+  cursor: pointer;
+  font: inherit;
+  padding: 0;
+}
+.meta {
+  color: #778;
+  font-size: 0.8rem;
+}
+.row-actions {
+  margin-top: 2px;
+}
+button {
+  background: #2f6b3a;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 0.4rem 0.9rem;
+  cursor: pointer;
+  font: inherit;
+}
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+button.secondary {
+  background: #888;
+}
+button.link {
+  background: none;
+  color: #2f5fb3;
+  padding: 0 0.4rem 0 0;
+}
+button.link.danger {
+  color: #b3352f;
+}
+.editor label {
+  display: block;
+  margin-bottom: 0.6rem;
+  font-size: 0.9rem;
+}
+.editor input,
+.editor textarea,
+.att-add input {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  margin-top: 2px;
+  padding: 0.4rem;
+  border: 1px solid #bbb;
+  border-radius: 6px;
+  font: inherit;
+}
+.editor-actions {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+.draft-hint {
+  font-size: 0.8rem;
+  color: #6a7;
+}
+.conclusion {
+  white-space: pre-wrap;
+  background: #fafaf6;
+  border: 1px solid #e5e5da;
+  border-radius: 6px;
+  padding: 0.6rem;
+}
+.attachments ul {
+  list-style: none;
+  padding: 0;
+}
+.attachments li {
+  display: flex;
+  gap: 0.6rem;
+  align-items: baseline;
+  flex-wrap: wrap;
+  border-top: 1px solid #eee;
+  padding: 0.35rem 0;
+}
+.att-name {
+  font-weight: 600;
+}
+.att-meta {
+  color: #778;
+  font-size: 0.8rem;
+}
+.att-note {
+  font-size: 0.85rem;
+  color: #445;
+}
+.att-add {
+  display: grid;
+  gap: 0.4rem;
+  margin-top: 0.5rem;
+}
+.empty {
+  color: #889;
+}
