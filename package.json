@@ -1,0 +1,15 @@
+{
+  "name": "rural-outage-workspace",
+  "version": "1.0.0",
+  "private": true,
+  "description": "离线优先的农村供电中断调查工作区（Web Components + TypeScript，本地持久化）",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test test/engine.test.ts test/store.test.ts test/flow.test.ts test/component.test.ts test/smoke.test.ts",
+    "serve": "node build.mjs && python3 -m http.server 8123 --directory dist"
+  },
+  "engines": {
+    "node": ">=22.6"
+  }
+}
