@@ -1,0 +1,104 @@
+/*
+ * token-usage.css — example consumer stylesheet for the Aurora Design Tokens.
+ *
+ * The variables below are the CSS custom properties emitted by the app's
+ * "导出 CSS" dialog (token id dotted path -> --dotted-name). This file shows
+ * how the semantic aliases from js/data/tokens.data.js are consumed by real
+ * components. It is a static sample asset; the dependency graph app itself
+ * does not depend on it at runtime.
+ */
+
+:root {
+  --font-body: var(--semantic-font-body);
+}
+
+body {
+  margin: 0;
+  font: var(--semantic-font-body);
+  color: var(--semantic-color-text);
+  background: var(--semantic-color-bg);
+  padding: 0 var(--semantic-space-page-padding);
+}
+
+.card {
+  background: var(--semantic-color-surface);
+  border: 1px solid var(--semantic-color-border);
+  border-radius: var(--semantic-radius-card);
+  padding: var(--semantic-space-card-padding);
+  box-shadow: 0 1px 2px rgba(15, 23, 42, .06);
+}
+
+.stack {
+  display: flex;
+  flex-direction: column;
+  gap: var(--semantic-space-stack-gap);
+}
+
+.stack-lg {
+  gap: var(--semantic-space-gap-lg);
+}
+
+.form-row {
+  display: flex;
+  gap: var(--semantic-space-gap-md);
+  align-items: center;
+}
+
+.tag-row {
+  display: flex;
+  gap: var(--semantic-space-gap-sm);
+  flex-wrap: wrap;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 36px;
+  padding: 0 var(--semantic-space-gap-md);
+  border-radius: var(--semantic-radius-button);
+  border: 1px solid transparent;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.btn-primary {
+  background: var(--semantic-color-primary);
+  color: #ffffff;
+}
+
+.btn-primary:hover {
+  background: var(--semantic-color-primary-hover);
+}
+
+.btn-danger {
+  background: var(--semantic-color-danger);
+  color: #ffffff;
+}
+
+.btn:focus-visible {
+  outline: 2px solid var(--semantic-color-focus-ring);
+  outline-offset: 2px;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px var(--semantic-space-gap-sm);
+  border-radius: var(--radius-full, 9999px);
+  font-size: 12px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.badge-success { background: var(--semantic-color-success); }
+.badge-warning { background: var(--semantic-color-warning); }
+
+.field-hint {
+  font-size: 12px;
+  color: var(--semantic-color-text-muted);
+}
+
+h1 { font: var(--semantic-font-h1); }
+h2 { font: var(--semantic-font-h2); }
+.caption { font: var(--semantic-font-caption); }

@@ -1,0 +1,15 @@
+{
+  "name": "token-dependency-graph",
+  "version": "1.0.0",
+  "description": "CSS design token dependency graph explorer built with Web Components and SVG",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "serve": "node server.js",
+    "test": "node test/run-tests.js",
+    "smoke": "node test/browser-smoke.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
