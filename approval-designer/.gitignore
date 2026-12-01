@@ -1,0 +1,4 @@
+node_modules
+dist
+scripts/.engine-test.bundle.mjs
+*.log
