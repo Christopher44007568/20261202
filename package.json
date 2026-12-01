@@ -1,0 +1,22 @@
+{
+  "name": "evacuation-editor",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "建筑疏散关系编辑器（Lit + SVG）",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "lit": "^3.3.0"
+  },
+  "devDependencies": {
+    "happy-dom": "^17.6.3",
+    "vite": "^6.3.5",
+    "vitest": "^3.1.4"
+  }
+}
