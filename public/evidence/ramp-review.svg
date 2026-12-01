@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="720" viewBox="0 0 960 720">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#cdd9d5"/>
+      <stop offset="1" stop-color="#eef0e7"/>
+    </linearGradient>
+    <linearGradient id="ground" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#b4aea0"/>
+      <stop offset="1" stop-color="#d5cebf"/>
+    </linearGradient>
+    <filter id="soft"><feGaussianBlur stdDeviation="10"/></filter>
+  </defs>
+  <rect width="960" height="720" fill="url(#sky)"/>
+  <circle cx="760" cy="120" r="62" fill="#f6edce" opacity=".7" filter="url(#soft)"/>
+  <path d="M0 260h960v460H0z" fill="#d8d2c4"/>
+  <path d="M0 260 960 188v62L0 360z" fill="#777e76"/>
+  <path d="M0 360 960 250v58L0 440z" fill="url(#ground)"/>
+  <path d="M90 470 860 350l34 188L142 654z" fill="#b4aa98"/>
+  <path d="M152 484 832 378l24 136L190 616z" fill="#c8c0b1"/>
+  <path d="M184 498 810 401" stroke="#f1c454" stroke-width="15" stroke-dasharray="44 28" opacity=".9"/>
+  <path d="M147 617 864 463l7 34L160 661z" fill="#847d70"/>
+  <rect x="452" y="344" width="160" height="9" rx="4" transform="rotate(-8 452 344)" fill="#282f2a"/>
+  <rect x="456" y="334" width="102" height="22" rx="4" transform="rotate(-8 456 334)" fill="#e15735"/>
+  <text x="460" y="349" fill="#fff" font-family="sans-serif" font-size="12" font-weight="700" transform="rotate(-8 460 349)">高差 6 mm</text>
+  <g transform="translate(710 458)">
+    <circle cx="0" cy="0" r="42" fill="#fff" opacity=".9"/>
+    <circle cx="0" cy="0" r="33" fill="#146c63"/>
+    <path d="M-5-18a9 9 0 1 1 0 18 9 9 0 0 1 0-18M-20 10h19l8 23h15M-2 8l-2 22 18 8" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="-17" cy="38" r="11" fill="none" stroke="#fff" stroke-width="5"/>
+    <circle cx="13" cy="38" r="7" fill="none" stroke="#fff" stroke-width="5"/>
+  </g>
+  <rect x="28" y="638" width="315" height="54" rx="12" fill="#13201c" opacity=".82"/>
+  <text x="52" y="662" fill="#f5f1e8" font-family="sans-serif" font-size="15" font-weight="700">EN-01 · 东侧缘石坡道</text>
+  <text x="52" y="681" fill="#c8d3cd" font-family="sans-serif" font-size="12">复核日期 2026.11.26  10:08</text>
+</svg>

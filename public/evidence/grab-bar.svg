@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="720" viewBox="0 0 960 720">
+  <rect width="960" height="720" fill="#d7d7cf"/>
+  <path d="M0 0h960v470H0z" fill="#e7e5dc"/>
+  <path d="M0 470h960v250H0z" fill="#9f9c90"/>
+  <g fill="#bfc4bd" stroke="#aeb3ac" stroke-width="2">
+    <path d="M0 80h420v470H0zM420 80h310v470H420zM730 80h230v470H730z" opacity=".45"/>
+  </g>
+  <path d="M0 495h960v18H0z" fill="#6f6d64"/>
+  <g>
+    <path d="M610 230h195c35 0 35 54 0 54H610v-54Z" fill="#e7e5dd"/>
+    <path d="M620 210h168c44 0 44 64 0 64H620z" fill="#f8f7f0" stroke="#cbc9bf" stroke-width="5"/>
+    <ellipse cx="776" cy="242" rx="57" ry="38" fill="#f2f0e8" stroke="#c5c3b8" stroke-width="4"/>
+  </g>
+  <path d="M350 438h290" stroke="#d4d1c5" stroke-width="65" stroke-linecap="round"/>
+  <path d="M350 438h290" stroke="#f2f0e9" stroke-width="49" stroke-linecap="round"/>
+  <path d="M470 438h240" stroke="#94958e" stroke-width="13" stroke-linecap="round"/>
+  <circle cx="470" cy="438" r="19" fill="#646a64"/>
+  <path d="M450 361h320M450 361v94M770 361v94" fill="none" stroke="#e2ad38" stroke-width="11" stroke-linecap="round"/>
+  <circle cx="462" cy="474" r="27" fill="#d84e32"/>
+  <path d="M450 474h24M462 462v24" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+  <rect x="29" y="635" width="356" height="56" rx="12" fill="#14201b" opacity=".87"/>
+  <text x="51" y="659" fill="#f5f1e7" font-family="sans-serif" font-size="15" font-weight="700">WC-02 · 右侧抓杆缺失</text>
+  <text x="51" y="680" fill="#c9d2cc" font-family="sans-serif" font-size="12">转移空间被占用 · 左侧抓杆已加固</text>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="720" viewBox="0 0 960 720">
+  <rect width="960" height="720" fill="#d9d7ce"/>
+  <path d="M0 0h960v720H0z" fill="#e8e4da"/>
+  <path d="M0 560 960 690v30H0z" fill="#a9a497"/>
+  <g fill="#c4bfb2">
+    <path d="M60 560h210v40H60zM330 584h220v42H330zM610 610h250v44H610z"/>
+  </g>
+  <path d="M48 515h210v45H48zM318 540h220v44H318zM598 566h260v44H598z" fill="#787b73"/>
+  <path d="M65 502h180v18H65zM334 526h184v18H334zM612 552h218v18H612z" fill="#4e554f"/>
+  <g fill="none" stroke="#f1c454" stroke-width="9">
+    <path d="M72 525h166M341 550h170M620 576h198"/>
+  </g>
+  <path d="M45 370h236" stroke="#252d28" stroke-width="17" stroke-linecap="round"/>
+  <path d="M58 374v128M266 374v128" stroke="#404943" stroke-width="11"/>
+  <circle cx="277" cy="368" r="21" fill="#e05734"/>
+  <text x="290" y="332" fill="#2a332d" font-family="sans-serif" font-size="16" font-weight="700">端部未延伸</text>
+  <path d="M292 344 301 355" stroke="#2a332d" stroke-width="2"/>
+  <rect x="28" y="634" width="340" height="58" rx="12" fill="#15211c" opacity=".86"/>
+  <text x="51" y="659" fill="#f4f0e6" font-family="sans-serif" font-size="15" font-weight="700">VT-03 · 二层转角扶手</text>
+  <text x="51" y="680" fill="#c8d2cc" font-family="sans-serif" font-size="12">中断 180 mm · 建议延伸 300 mm</text>
+</svg>

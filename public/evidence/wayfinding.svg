@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="720" viewBox="0 0 960 720">
+  <defs>
+    <linearGradient id="dusk" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#394943"/>
+      <stop offset=".62" stop-color="#718078"/>
+      <stop offset="1" stop-color="#c3bba8"/>
+    </linearGradient>
+    <linearGradient id="stone" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#827f73"/>
+      <stop offset="1" stop-color="#bbb3a1"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="720" fill="url(#dusk)"/>
+  <path d="M0 242 530 160v426H0z" fill="#536158"/>
+  <path d="M530 160 960 230v440H530z" fill="#9c9587"/>
+  <path d="M0 540 960 610v110H0z" fill="url(#stone)"/>
+  <path d="M0 540 960 610v30L0 572z" fill="#6d685e"/>
+  <rect x="620" y="292" width="180" height="160" rx="5" fill="#38443e"/>
+  <rect x="636" y="308" width="148" height="128" rx="3" fill="#b7c5bb" opacity=".62"/>
+  <path d="M640 308 784 308M640 436l144-88" stroke="#dfe6df" stroke-width="10" opacity=".5"/>
+  <g transform="translate(166 162)">
+    <rect x="0" y="0" width="250" height="112" rx="8" fill="#f0ede3" stroke="#4f5b53" stroke-width="5"/>
+    <path d="M20 56h34m-12-13 13 13-13 13" fill="none" stroke="#1c5b53" stroke-width="8" stroke-linecap="round"/>
+    <text x="75" y="48" fill="#1d2b26" font-family="sans-serif" font-size="24" font-weight="700">主入口</text>
+    <text x="75" y="82" fill="#657069" font-family="sans-serif" font-size="15">Main entrance · 40 m</text>
+    <rect x="106" y="112" width="28" height="205" fill="#606a62"/>
+    <rect x="93" y="300" width="54" height="12" rx="6" fill="#4d574f"/>
+  </g>
+  <g transform="translate(478 300)">
+    <ellipse cx="70" cy="178" rx="112" ry="26" fill="#28322c" opacity=".25"/>
+    <path d="M16 162c18-67 38-109 75-123 44-17 71 25 55 68-10 28-44 45-73 33-22-9-32-36-19-57" fill="#285b43"/>
+    <path d="M47 152c10-53 27-85 52-93M72 139c-24 5-38 18-45 38M81 77c-10-6-17-16-14-27" fill="none" stroke="#3d7957" stroke-width="18" stroke-linecap="round"/>
+    <path d="M30 154C-5 176-24 216-9 253" fill="none" stroke="#2d6547" stroke-width="24" stroke-linecap="round"/>
+    <path d="M5 90c-38 35-61 88-41 140" fill="none" stroke="#386f50" stroke-width="20" stroke-linecap="round"/>
+  </g>
+  <rect x="30" y="636" width="342" height="56" rx="12" fill="#101b16" opacity=".84"/>
+  <text x="52" y="660" fill="#f4f0e7" font-family="sans-serif" font-size="15" font-weight="700">EN-03 · 入口导视可见性</text>
+  <text x="52" y="680" fill="#c6d0ca" font-family="sans-serif" font-size="12">夜间照度 26 lx · 绿植遮挡</text>
+</svg>
