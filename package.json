@@ -1,0 +1,11 @@
+{
+  "name": "resource-constraint-graph",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "资源预留约束图：冲突检测、冲突路径定位与最早可执行顺序",
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "start": "python3 -m http.server 8080"
+  }
+}
