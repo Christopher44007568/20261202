@@ -1,0 +1,284 @@
+dialog {
+  color: var(--ink);
+  background: var(--card);
+  border: 1px solid var(--line);
+  box-shadow: 0 32px 90px rgba(8, 25, 19, 0.26);
+}
+
+dialog::backdrop {
+  background: rgba(9, 24, 19, 0.58);
+  backdrop-filter: blur(3px);
+}
+
+dialog[open] {
+  animation: dialog-in 0.2s ease both;
+}
+
+@keyframes dialog-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.988);
+  }
+}
+
+.editor-dialog {
+  width: min(700px, calc(100vw - 32px));
+  max-height: calc(100vh - 40px);
+  padding: 0;
+  border-radius: 16px;
+  overflow: auto;
+}
+
+.editor-form {
+  padding: 0;
+}
+
+.dialog-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 22px 24px 17px;
+  border-bottom: 1px solid #e9ede5;
+}
+
+.dialog-head h2 {
+  margin-top: 4px;
+  font-family: "Songti SC", "STSong", serif;
+  font-size: 23px;
+  font-weight: 700;
+}
+
+.dialog-subtitle {
+  margin-top: 4px;
+  color: var(--muted);
+  font-size: 10px;
+}
+
+.editor-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px 17px;
+  padding: 19px 24px 8px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+
+.field--wide {
+  grid-column: 1 / -1;
+}
+
+.field__label {
+  color: var(--ink-soft);
+  font-size: 10px;
+  font-weight: 650;
+}
+
+.field__label em {
+  margin-left: 3px;
+  color: var(--accent-dark);
+  font-size: 8px;
+  font-style: normal;
+  font-weight: 500;
+}
+
+.field input,
+.field textarea,
+.field select {
+  width: 100%;
+  color: var(--ink);
+  background: #fbfcf8;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  font-size: 11px;
+}
+
+.field input {
+  height: 38px;
+  padding: 0 11px;
+}
+
+.field textarea {
+  min-height: 72px;
+  padding: 10px 11px;
+  line-height: 1.65;
+  resize: vertical;
+}
+
+.field select {
+  height: 38px;
+  padding: 0 32px 0 11px;
+  appearance: none;
+}
+
+.field input::placeholder,
+.field textarea::placeholder {
+  color: #a5ada7;
+}
+
+.field input:hover,
+.field textarea:hover,
+.field select:hover {
+  border-color: var(--line-strong);
+}
+
+.field input:focus,
+.field textarea:focus,
+.field select:focus {
+  background: #fff;
+  border-color: #a8b8aa;
+  outline: 2px solid rgba(43, 103, 82, 0.09);
+}
+
+.input-shell,
+.select-shell {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.input-shell > svg,
+.select-shell > svg {
+  position: absolute;
+  color: var(--muted-light);
+  pointer-events: none;
+}
+
+.input-shell > svg {
+  left: 11px;
+}
+
+.input-shell input {
+  padding-left: 35px;
+}
+
+.select-shell > svg {
+  right: 11px;
+}
+
+.form-message {
+  min-height: 16px;
+  padding: 0 24px;
+  color: var(--red);
+  font-size: 10px;
+}
+
+.dialog-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 14px 24px 19px;
+}
+
+.sequence-hint {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--muted-light);
+  font-size: 9px;
+}
+
+.dialog-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.confirm-dialog {
+  width: min(440px, calc(100vw - 32px));
+  padding: 23px;
+  border-radius: 14px;
+}
+
+.confirm-body {
+  display: flex;
+  gap: 14px;
+}
+
+.confirm-icon {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  flex: 0 0 42px;
+  color: var(--red);
+  background: var(--red-soft);
+  border-radius: 11px;
+}
+
+.confirm-body h2 {
+  font-family: "Songti SC", "STSong", serif;
+  font-size: 19px;
+}
+
+.confirm-body p {
+  margin-top: 7px;
+  color: var(--muted);
+  font-size: 10px;
+  line-height: 1.65;
+}
+
+.confirm-body .confirm-note {
+  margin-top: 7px;
+  padding: 7px 9px;
+  color: #8e6225;
+  background: #fbf1df;
+  border-radius: 6px;
+  font-size: 9px;
+}
+
+.confirm-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 20px;
+}
+
+.toast {
+  position: fixed;
+  z-index: 1000;
+  right: 24px;
+  bottom: 24px;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  max-width: min(440px, calc(100vw - 32px));
+  padding: 12px 15px;
+  color: #f0f4ed;
+  background: #1b332a;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 9px;
+  box-shadow: 0 15px 40px rgba(9, 24, 19, 0.24);
+  font-size: 11px;
+  line-height: 1.5;
+  opacity: 0;
+  transform: translateY(8px);
+  transition: 0.24s ease;
+}
+
+.toast--visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.toast__dot {
+  width: 6px;
+  height: 6px;
+  flex: 0 0 6px;
+  background: #7eb99e;
+  border-radius: 50%;
+}
+
+.toast--warning .toast__dot {
+  background: var(--accent);
+}
+
+.toast--success .toast__dot {
+  background: #7ed2a4;
+  box-shadow: 0 0 0 3px rgba(126, 210, 164, 0.12);
+}

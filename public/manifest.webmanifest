@@ -1,0 +1,17 @@
+{
+  "name": "地脉 · 灾害演练观察台",
+  "short_name": "地脉观察台",
+  "description": "带时间标记的灾害演练观察记录与回放工具",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#eef1eb",
+  "theme_color": "#102520",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
