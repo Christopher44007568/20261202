@@ -1,0 +1,17 @@
+{
+  "name": "version-migration-graph",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "版本迁移状态图：Web Components + 原生 SVG，规划升级/回滚路径，诊断缺失脚本、版本分叉与重复路径",
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "serve": "node scripts/serve.mjs",
+    "serve:py": "python3 -m http.server 8080",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}

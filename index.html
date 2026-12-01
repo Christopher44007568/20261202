@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>版本迁移状态图 · Web Components + SVG</title>
+    <meta
+      name="description"
+      content="数据版本迁移状态图：节点为数据版本，边为升级/回滚脚本；支持路径规划、缺失脚本与精确断点诊断、版本分叉与重复路径分析，删除脚本即时失效相关路径。"
+    />
+    <link rel="stylesheet" href="./assets/styles.css" />
+  </head>
+  <body>
+    <migration-app aria-label="版本迁移状态图应用"></migration-app>
+    <script type="module" src="./src/app.js"></script>
+  </body>
+</html>
