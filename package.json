@@ -1,0 +1,15 @@
+{
+  "name": "stepwise-repro-recorder",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Offline defect reproduction recorder built with Web Components and TypeScript.",
+  "scripts": {
+    "build": "esbuild src/app.ts --bundle --format=iife --target=es2021 --sourcemap --outfile=app.js && cp src/styles.css styles.css",
+    "check": "tsc --noEmit",
+    "serve": "python3 -m http.server 4173"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "typescript": "^5.9.3"
+  }
+}
