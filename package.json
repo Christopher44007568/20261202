@@ -1,0 +1,11 @@
+{
+  "name": "evidence-provenance-editor",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "证据溯源图编辑器：材料版本、处理步骤、断言、结论的支持/反驳关系图谱",
+  "scripts": {
+    "test": "node --test tests/",
+    "start": "node scripts/serve.js"
+  }
+}
