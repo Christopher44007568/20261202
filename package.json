@@ -1,0 +1,26 @@
+{
+  "name": "uid5-0037",
+  "version": "1.0.0",
+  "description": "Repository initialized for 20261202.",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc",
+    "test": "tsc && node test/store.test.mjs",
+    "serve": "python3 -m http.server 8080"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Christopher44007568/20261202.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/Christopher44007568/20261202/issues"
+  },
+  "homepage": "https://github.com/Christopher44007568/20261202#readme",
+  "devDependencies": {
+    "typescript": "^7.0.2"
+  }
+}

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>档案目录层级重排器</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="toolbar">
+      <h1>档案目录层级重排器</h1>
+      <button id="undo-btn" type="button">撤销 (Ctrl+Z)</button>
+      <span id="sel-count" aria-live="polite">已选 0 项</span>
+      <details class="help">
+        <summary>键盘操作</summary>
+        <ul>
+          <li>↑/↓ 移动焦点，←/→ 折叠/展开</li>
+          <li>空格或 Ctrl+点击 勾选多项</li>
+          <li>M 拾起所选（未勾选则拾起焦点项）</li>
+          <li>Enter 在焦点处放下并预览，Esc 取消</li>
+          <li>Ctrl+Z 撤销整批移动</li>
+        </ul>
+      </details>
+    </header>
+
+    <div id="carry-bar" hidden>
+      <span id="carry-text"></span>
+      <button id="carry-cancel" type="button">取消搬运</button>
+    </div>
+
+    <main class="layout">
+      <section class="tree-pane" aria-label="目录树">
+        <archive-tree></archive-tree>
+      </section>
+      <aside class="side-pane">
+        <issue-panel></issue-panel>
+        <ref-list></ref-list>
+      </aside>
+    </main>
+
+    <move-preview></move-preview>
+    <script type="module" src="dist/main.js"></script>
+  </body>
+</html>
